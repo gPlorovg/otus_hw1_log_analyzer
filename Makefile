@@ -26,9 +26,3 @@ test-cov:
 run:
 	@echo "Running the application..."
 	$(PYTHON) $(SRC)
-
-clean:
-	@echo "Cleaning up..."
-	rm -rf `find . -name __pycache__`
-	rm -f `find . -type f -name '*.py[co]' `
-	rm -rf .pytest_cache .mypy_cache .coverage htmlcov
