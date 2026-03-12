@@ -1,0 +1,6 @@
+{
+    "REPORT_SIZE": 100,
+    "REPORT_DIR": "analysis_reports",
+    "LOG_DIR": "nginx_logs",
+    "LOG_FILE": ""
+}
