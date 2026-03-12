@@ -13,6 +13,7 @@ dev = [
     "mypy>=1.19.1",
     "pre-commit>=4.5.1",
     "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
     "ruff>=0.15.4",
 ]
 
@@ -39,3 +40,16 @@ strict = true
 warn_unused_configs = true
 ignore_missing_imports = true
 show_error_codes = true
+
+[[tool.mypy.overrides]]
+module = "tests"
+disallow_untyped_defs = false
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+addopts = "-ra -q --tb=short"
+
+python_files = "tests.py"
+python_classes = "Test*"
+python_functions = "test_*"
